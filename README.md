@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-banner.svg" alt="Md. Sahabir Hasan — AI/ML Engineer & Team Lead" width="100%" />
+<img src="https://raw.githubusercontent.com/saim-sahabir/saim-sahabir/master/assets/profile-banner.png" alt="Md. Sahabir Hasan — AI/ML Engineer & Team Lead" width="100%" />
 
 <br />
 <br />
