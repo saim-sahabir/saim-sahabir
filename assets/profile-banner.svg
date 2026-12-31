@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Md. Sahabir Hasan — AI/ML Engineer & Team Lead">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="55%" stop-color="#0D1526"/>
+      <stop offset="100%" stop-color="#091624"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#14B8A6"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="80%" stop-color="#14B8A6" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1E293B" stroke-width="0.6" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <!-- Base container -->
+  <rect width="1200" height="260" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="16" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="258" rx="15" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Subtle architectural node schematic on right -->
+  <g stroke="#334155" fill="none" stroke-width="1.2">
+    <rect x="886" y="54" width="108" height="30" rx="6" fill="#0B1220" stroke="#0EA5E9" stroke-opacity="0.45"/>
+    <rect x="886" y="114" width="108" height="30" rx="6" fill="#0B1220" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <rect x="886" y="174" width="108" height="30" rx="6" fill="#0B1220" stroke="#14B8A6" stroke-opacity="0.45"/>
+    <rect x="1038" y="114" width="96" height="30" rx="6" fill="#0B1220" stroke="#475569"/>
+  </g>
+  <g font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" font-weight="600" text-anchor="middle">
+    <text x="940" y="73" fill="#38BDF8">AI / ML</text>
+    <text x="940" y="133" fill="#7DD3FC">CLOUD / OPS</text>
+    <text x="940" y="193" fill="#2DD4BF">SECURITY</text>
+    <text x="1086" y="133" fill="#E2E8F0">FINTECH</text>
+  </g>
+  <g stroke="url(#accent)" stroke-opacity="0.5" fill="none" stroke-width="1.4">
+    <path d="M 994 69 H 1016 V 129 H 1038"/>
+    <path d="M 994 129 H 1038"/>
+    <path d="M 994 189 H 1016 V 129 H 1038"/>
+  </g>
+  <circle cx="1016" cy="129" r="3.5" fill="#38BDF8"/>
+
+  <!-- Left accent bar -->
+  <rect x="64" y="64" width="4" height="126" rx="2" fill="url(#accent)"/>
+
+  <!-- Name & headline -->
+  <g transform="translate(92, 102)">
+    <text x="0" y="0" font-family="Inter, Segoe UI, system-ui, -apple-system, sans-serif" font-size="42" font-weight="800" fill="#F8FAFC" letter-spacing="-1">Md. Sahabir Hasan</text>
+    <text x="0" y="34" font-family="Inter, Segoe UI, system-ui, -apple-system, sans-serif" font-size="18" font-weight="500" fill="#94A3B8">
+      AI/ML Engineer &amp; Team Lead (FinTech) · Software, Cloud, DevOps &amp; Security
+    </text>
+
+    <!-- Domain pills -->
+    <g transform="translate(0, 56)" font-family="JetBrains Mono, Consolas, monospace" font-size="11" font-weight="600">
+      <rect x="0" y="0" width="112" height="28" rx="6" fill="#0B1220" stroke="#38BDF8" stroke-opacity="0.45"/>
+      <text x="56" y="18" text-anchor="middle" fill="#38BDF8">4+ YRS EXP</text>
+
+      <rect x="122" y="0" width="116" height="28" rx="6" fill="#0B1220" stroke="#1E293B"/>
+      <text x="180" y="18" text-anchor="middle" fill="#CBD5E1">AI / ML LEAD</text>
+
+      <rect x="248" y="0" width="132" height="28" rx="6" fill="#0B1220" stroke="#1E293B"/>
+      <text x="314" y="18" text-anchor="middle" fill="#CBD5E1">CLOUD &amp; DEVOPS</text>
+
+      <rect x="390" y="0" width="154" height="28" rx="6" fill="#0B1220" stroke="#14B8A6" stroke-opacity="0.45"/>
+      <text x="467" y="18" text-anchor="middle" fill="#2DD4BF">INTERNET SECURITY</text>
+    </g>
+  </g>
+
+  <!-- Subtle bottom rule -->
+  <rect x="64" y="236" width="1072" height="1.5" rx="0.75" fill="url(#rule)"/>
+</svg>
